@@ -1,0 +1,22 @@
+# Entornos
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/
+.env
+
+git rm -r --cached components/__pycache__ core/__pycache__ services/__pycache__ views/__pycache__
+git add .gitignore
+git commit -m "Agregar .gitignore y quitar archivos compilados" -m "- Excluye __pycache__, entornos y archivos del editor"
