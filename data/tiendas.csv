@@ -1,0 +1,61 @@
+shop_name,shop_id,ciudad,tienda_nombre,tienda_tipo
+"!Якутск Орджоникидзе, 56 фран",0,Yakutsk,Yakutsk Ordzhonikidze 56 (franquicia),Física
+"!Якутск ТЦ ""Центральный"" фран",1,Yakutsk,Yakutsk CC Tsentralny (franquicia),Física
+"Адыгея ТЦ ""Мега""",2,Adygea,Adygea CC Mega,Física
+"Балашиха ТРК ""Октябрь-Киномир""",3,Balashikha,Balashikha CCE Oktyabr-Kinomir,Física
+"Волжский ТЦ ""Волга Молл""",4,Volzhsky,Volzhsky CC Volga Mall,Física
+"Вологда ТРЦ ""Мармелад""",5,Vologda,Vologda CCE Marmelad,Física
+"Воронеж (Плехановская, 13)",6,Voronezh,Voronezh (Plekhanovskaya 13),Física
+"Воронеж ТРЦ ""Максимир""",7,Voronezh,Voronezh CCE Maksimir,Física
+"Воронеж ТРЦ Сити-Парк ""Град""",8,Voronezh,Voronezh CCE City-Park Grad,Física
+Выездная Торговля,9,Itinerante,Ventas itinerantes,Itinerante
+Жуковский ул. Чкалова 39м?,10,Zhukovsky,Zhukovsky calle Chkalova 39m?,Física
+Жуковский ул. Чкалова 39м²,11,Zhukovsky,Zhukovsky calle Chkalova 39m²,Física
+Интернет-магазин ЧС,12,Internet,Tienda en línea ChS,En línea
+"Казань ТЦ ""Бехетле""",13,Kazán,Kazán CC Bekhetle,Física
+"Казань ТЦ ""ПаркХаус"" II",14,Kazán,Kazán CC ParkHouse II,Física
+"Калуга ТРЦ ""XXI век""",15,Kaluga,Kaluga CCE XXI Vek,Física
+"Коломна ТЦ ""Рио""",16,Kolomna,Kolomna CC Rio,Física
+"Красноярск ТЦ ""Взлетка Плаза""",17,Krasnoyarsk,Krasnoyarsk CC Vzletka Plaza,Física
+"Красноярск ТЦ ""Июнь""",18,Krasnoyarsk,Krasnoyarsk CC Iyun,Física
+"Курск ТЦ ""Пушкинский""",19,Kursk,Kursk CC Pushkinsky,Física
+"Москва ""Распродажа""",20,Moscú,Moscú 'Liquidación' (evento),Itinerante
+"Москва МТРЦ ""Афи Молл""",21,Moscú,Moscú CCE Afi Mall,Física
+Москва Магазин С21,22,Moscú,Moscú Tienda C21,Física
+"Москва ТК ""Буденовский"" (пав.А2)",23,Moscú,Moscú CC Budenovsky (pab. A2),Física
+"Москва ТК ""Буденовский"" (пав.К7)",24,Moscú,Moscú CC Budenovsky (pab. K7),Física
+"Москва ТРК ""Атриум""",25,Moscú,Moscú CCE Atrium,Física
+"Москва ТЦ ""Ареал"" (Беляево)",26,Moscú,Moscú CC Areal (Belyaevo),Física
+"Москва ТЦ ""МЕГА Белая Дача II""",27,Moscú,Moscú CC MEGA Belaya Dacha II,Física
+"Москва ТЦ ""МЕГА Теплый Стан"" II",28,Moscú,Moscú CC MEGA Teply Stan II,Física
+"Москва ТЦ ""Новый век"" (Новокосино)",29,Moscú,Moscú CC Novy Vek (Novokosino),Física
+"Москва ТЦ ""Перловский""",30,Moscú,Moscú CC Perlovsky,Física
+"Москва ТЦ ""Семеновский""",31,Moscú,Moscú CC Semenovsky,Física
+"Москва ТЦ ""Серебряный Дом""",32,Moscú,Moscú CC Serebryany Dom,Física
+"Мытищи ТРК ""XL-3""",33,Mytishchi,Mytishchi CCE XL-3,Física
+"Н.Новгород ТРЦ ""РИО""",34,Nizhni Nóvgorod,N. Nóvgorod CCE RIO,Física
+"Н.Новгород ТРЦ ""Фантастика""",35,Nizhni Nóvgorod,N. Nóvgorod CCE Fantastika,Física
+"Новосибирск ТРЦ ""Галерея Новосибирск""",36,Novosibirsk,Novosibirsk CCE Galereya Novosibirsk,Física
+"Новосибирск ТЦ ""Мега""",37,Novosibirsk,Novosibirsk CC Mega,Física
+"Омск ТЦ ""Мега""",38,Omsk,Omsk CC Mega,Física
+"РостовНаДону ТРК ""Мегацентр Горизонт""",39,Rostov del Don,Rostov CCE Megatsentr Gorizont,Física
+"РостовНаДону ТРК ""Мегацентр Горизонт"" Островной",40,Rostov del Don,Rostov CCE Megatsentr Gorizont (Isla),Física
+"РостовНаДону ТЦ ""Мега""",41,Rostov del Don,Rostov CC Mega,Física
+"СПб ТК ""Невский Центр""",42,San Petersburgo,San Petersburgo CC Nevsky Tsentr,Física
+"СПб ТК ""Сенная""",43,San Petersburgo,San Petersburgo CC Sennaya,Física
+"Самара ТЦ ""Мелодия""",44,Samara,Samara CC Melodiya,Física
+"Самара ТЦ ""ПаркХаус""",45,Samara,Samara CC ParkHouse,Física
+"Сергиев Посад ТЦ ""7Я""",46,Sergiev Posad,Sergiev Posad CC 7Ya,Física
+"Сургут ТРЦ ""Сити Молл""",47,Surgut,Surgut CCE City Mall,Física
+"Томск ТРЦ ""Изумрудный Город""",48,Tomsk,Tomsk CCE Izumrudny Gorod,Física
+"Тюмень ТРЦ ""Кристалл""",49,Tiumén,Tiumén CCE Kristall,Física
+"Тюмень ТЦ ""Гудвин""",50,Tiumén,Tiumén CC Gudvin,Física
+"Тюмень ТЦ ""Зеленый Берег""",51,Tiumén,Tiumén CC Zeleny Bereg,Física
+"Уфа ТК ""Центральный""",52,Ufá,Ufá CC Tsentralny,Física
+"Уфа ТЦ ""Семья"" 2",53,Ufá,Ufá CC Semya 2,Física
+"Химки ТЦ ""Мега""",54,Jimki,Jimki CC Mega,Física
+Цифровой склад 1С-Онлайн,55,Digital,Almacén digital 1C-Online,Digital
+"Чехов ТРЦ ""Карнавал""",56,Chéjov,Chéjov CCE Karnaval,Física
+"Якутск Орджоникидзе, 56",57,Yakutsk,Yakutsk Ordzhonikidze 56,Física
+"Якутск ТЦ ""Центральный""",58,Yakutsk,Yakutsk CC Tsentralny,Física
+"Ярославль ТЦ ""Альтаир""",59,Yaroslavl,Yaroslavl CC Altair,Física
