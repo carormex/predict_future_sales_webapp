@@ -213,3 +213,51 @@ def tabla_detalle(df: pd.DataFrame,
                       "unidades": "Unidades vendidas",
                       "ingresos": "Ingresos (rublos)",
                   })
+
+
+@st.cache_data
+def valores_tipicos() -> dict[str, int]:
+    """Combinación típica: tienda, categoría y producto más vendidos.
+
+    Returns:
+        IDs de la combinación por defecto del formulario.
+    """
+    mensual = cargar_mensual()
+    tienda = int(mensual.groupby("shop_id")["unidades"].sum().idxmax())
+    categoria = int(
+        mensual.groupby("item_category_id")["unidades"].sum().idxmax()
+    )
+    prod = cargar_por_producto()
+    de_cat = prod[prod["item_category_id"] == categoria]
+    item = int(de_cat.groupby("item_id")["unidades"].sum().idxmax())
+    return {"shop_id": tienda, "item_category_id": categoria,
+            "item_id": item}
+
+
+def historial_par(shop_id: int, item_id: int,
+                  mes: int) -> dict[str, float | None]:
+    """Ventas del par en meses anteriores y precio promedio del producto.
+
+    Args:
+        shop_id: Tienda.
+        item_id: Producto.
+        mes: Mes a predecir (date_block_num).
+
+    Returns:
+        Unidades hace 1, 2, 3 y 12 meses, y precio promedio previo.
+    """
+    prod = cargar_por_producto()
+    par = prod[(prod["shop_id"] == shop_id) & (prod["item_id"] == item_id)]
+    por_mes = par.set_index("date_block_num")["unidades"]
+    historial: dict[str, float | None] = {
+        f"Hace {k} mes{'es' if k > 1 else ''}":
+            float(por_mes.get(mes - k, 0.0))
+        for k in (1, 2, 3, 12)
+    }
+    previo = prod[(prod["item_id"] == item_id)
+                  & (prod["date_block_num"] < mes)]
+    unidades = previo["unidades"].sum()
+    historial["Precio promedio"] = (
+        float(previo["ingresos"].sum() / unidades) if unidades else None
+    )
+    return historial
